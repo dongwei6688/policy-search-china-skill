@@ -2256,5 +2256,29 @@
   "attachment_url": "https://zwgk.mct.gov.cn/zfxxgkml/zcfg/gfxwj/202611/P020261112513066081151.doc",
   "text_path": "cache/gov/文化和旅游部技术创新中心管理办法.txt",
   "page_path": "cache/gov/文化和旅游部关于印发_文化和旅游部技术创.html"
+ },
+ {
+  "doc_number": "建办〔2026〕71号",
+  "title": "住房城乡建设部等9部门关于实施“人工智能+城市治理”行动的意见",
+  "issuer": "住房城乡建设部 国家发展改革委 中央网信办 教育部 工业和信息化部 财政部 交通运输部 应急管理部 国家数据局",
+  "date": "2026-11-19",
+  "date_source": "page-metadata",
+  "date_evidence": "页面结构化字段「成文日期：2026年11月19日」；文末落款「2026年11月19日」；发布 2026-12-02",
+  "published_date": "2026-12-02",
+  "issued_date": "2026-11-19",
+  "doc_type": "",
+  "source_url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7087865.htm",
+  "tags": [
+   "人工智能+城市治理",
+   "智慧城市",
+   "CIM平台",
+   "高质量数据集",
+   "城市数字更新"
+  ],
+  "searched_at": "2026-12-03",
+  "summary": "住房城乡建设部等9部门联合印发。到2030年建成一批“人工智能+城市治理”标志性创新工程，打造自主可控的“城市治理智能体”；部署城市感知能力数智化升级、城市治理高质量数据集与CIM平台建设、城市安全韧性提升、为民服务场景拓展（“一网通办”智能转型、智慧城市与智能网联汽车协同）、城市智能运行体系、数据资源开发利用与试点城市建设等任务。",
+  "format": "html",
+  "local_path": "cache/gov/zhufangchengxiang_9bumen_ai_chengshizhili_2026.html",
+  "page_path": "cache/gov/zhufangchengxiang_9bumen_ai_chengshizhili_2026.html"
  }
 ]

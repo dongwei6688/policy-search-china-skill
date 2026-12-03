@@ -545,5 +545,55 @@
   "format": "html",
   "text_path": "cache/miit/attachments/qinggong_252.txt",
   "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/5098c65e79b34d6ab524363f75b115da.pdf"
+ },
+ {
+  "doc_number": "工信厅企业〔2026〕43号",
+  "title": "工业和信息化部办公厅关于发布中小企业数智化水平评测指标（2026年版）的通知",
+  "issuer": "工业和信息化部办公厅",
+  "date": "2026-11-04",
+  "date_source": "doc-issued",
+  "date_evidence": "文末落款「工业和信息化部办公厅 2026年11月4日」；页面发布 2026-12-02",
+  "published_date": "2026-12-02",
+  "issued_date": "2026-11-04",
+  "doc_type": "standard",
+  "source_url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_ebacc39241b84c4b90afe5f63cf220b4.html",
+  "tags": [
+   "中小企业数智化",
+   "评测指标",
+   "人工智能",
+   "专精特新"
+  ],
+  "searched_at": "2026-12-03",
+  "summary": "工业和信息化部办公厅发布《中小企业数智化水平评测指标（2026年版）》，在2024年版基础上将等级由四级拓展为五级（基础级、规范级、协同级、精益级、智能级），新增数据管理、组织机制等指标并设开放性场景，明确各级定量得分、约束性场景数量与关键单项底线要求；2027年4月30日前为过渡期，之后相关工作统一采用新版指标。",
+  "format": "pdf",
+  "local_path": "cache/miit/attachments/zhongxiaoqiye_shuzhihua_kaoping_zhibiao_2026.pdf",
+  "page_path": "cache/miit/zhongxiaoqiye_shuzhihua_kaoping_zhibiao_2026.html",
+  "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202612/4d88c4ad14b04f3899bfb23d5c27816f.pdf",
+  "text_path": "cache/miit/attachments/zhongxiaoqiye_shuzhihua_kaoping_zhibiao_2026.txt"
+ },
+ {
+  "doc_number": "工企业函〔2026〕383号",
+  "title": "工业和信息化部中小企业局关于印发《中小企业人工智能应用参考读本（2026年版）》的通知",
+  "issuer": "工业和信息化部中小企业局",
+  "date": "2026-11-27",
+  "date_source": "page-metadata",
+  "date_evidence": "页面结构化字段「成文日期：2026年11月27日」；文末落款「2026年11月27日」；发布 2026-12-02",
+  "published_date": "2026-12-02",
+  "issued_date": "2026-11-27",
+  "doc_type": "guideline",
+  "source_url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7087894.htm",
+  "tags": [
+   "中小企业",
+   "人工智能应用",
+   "读本",
+   "人工智能+"
+  ],
+  "searched_at": "2026-12-03",
+  "summary": "工业和信息化部中小企业局印发《中小企业人工智能应用参考读本（2026年版）》，按应用价值、典型场景、系统架构、部署方式、常见问题五个部分组织，把典型应用归纳为“帮人看、帮人算、帮人创、帮人做”四类，并提出“直接买、做适配、做微调、深度练”四类实施路径，为中小企业选择场景、技术选型和落地实施提供参考。",
+  "format": "pdf",
+  "local_path": "cache/miit/attachments/zhongxiaoqiye_ai_cankaoduben_2026.pdf",
+  "page_path": "cache/miit/zhongxiaoqiye_ai_cankaoduben_2026.html",
+  "attachment_url": "https://www.gov.cn/zhengce/zhengceku/202612/P020261202779288805958.pdf",
+  "text_path": "cache/miit/attachments/zhongxiaoqiye_ai_cankaoduben_2026.txt"
  }
 ]

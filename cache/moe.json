@@ -51,5 +51,29 @@
   "published_date": "2026-08-31",
   "issued_date": "2026-08-27",
   "date_evidence": "页面结构化字段「成文日期/生成日期/制发日期」= 2026-08-27；原记录日期 2026-08-31 另存 published_date"
+ },
+ {
+  "doc_number": "",
+  "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+  "issuer": "中共中央办公厅 国务院办公厅",
+  "date": "2026-12-02",
+  "date_source": "page-metadata",
+  "date_evidence": "页面无落款；页面「日期：2026-12-02 来源：新华社」，取发布日期",
+  "published_date": "",
+  "issued_date": "2026-12-02",
+  "doc_type": "",
+  "source_url": "http://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1778/202612/t20261202_1460472.html",
+  "tags": [
+   "基础教育",
+   "教育数字化",
+   "人工智能+教育",
+   "智慧教育平台",
+   "中央文件"
+  ],
+  "searched_at": "2026-12-03",
+  "summary": "中共中央办公厅、国务院办公厅印发。提出到2030年九年义务教育优质均衡水平显著提升、到2035年建成高质量基础教育体系；部署立德树人、适应人口变化的资源配置、课程体系与科技教育、稳慎推进人工智能应用（建设国家教育大数据中心、国家中小学智慧教育平台，实施基础教育数字化战略，推进智慧校园与人工智能融入教、学、管、评、研）、教师队伍建设和学校治理等七方面任务。",
+  "format": "html",
+  "local_path": "cache/moe/zhonggong_guoban_jichujiaoyu_gaozhiliang_2026.html",
+  "page_path": "cache/moe/zhonggong_guoban_jichujiaoyu_gaozhiliang_2026.html"
  }
 ]
