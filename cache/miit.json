@@ -595,5 +595,26 @@
   "page_path": "cache/miit/zhongxiaoqiye_ai_cankaoduben_2026.html",
   "attachment_url": "https://www.gov.cn/zhengce/zhengceku/202612/P020261202779288805958.pdf",
   "text_path": "cache/miit/attachments/zhongxiaoqiye_ai_cankaoduben_2026.txt"
+ },
+ {
+  "doc_number": "工信厅信管函〔2026〕459号",
+  "title": "工业和信息化部办公厅关于规范互联网数据中心业务计费管理工作的通知",
+  "issuer": "工业和信息化部办公厅",
+  "date": "2026-09-24",
+  "date_source": "doc-issued",
+  "published_date": "2026-12-04",
+  "issued_date": "2026-09-24",
+  "doc_type": "",
+  "source_url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_251a00b61a8e40b89aca16012e059fed.html",
+  "tags": [
+   "互联网数据中心",
+   "算力",
+   "云计算",
+   "计费管理"
+  ],
+  "searched_at": "2026-12-07",
+  "summary": "规范互联网数据中心业务计费管理，围绕计费管理制度、标准规范、计费准确性、计费透明度、风险监测预警、违规处置六方面部署任务，覆盖云主机、云存储、智能算力、超级算力及大模型调用Token等新兴业务计费项。",
+  "local_path": "cache/miit/工业和信息化部办公厅关于规范互联网数据中.html",
+  "format": "html"
  }
 ]
