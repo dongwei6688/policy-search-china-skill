@@ -6,7 +6,7 @@
    "issuer": "商务部 中央宣传部 中央网信办 工业和信息化部 文化和旅游部 中国人民银行 国家数据局 国家外汇局",
    "date": "2026-11-25",
    "date_source": "candidate",
-   "published_date": "",
+   "published_date": "2026-12-09",
    "issued_date": "",
    "doc_type": "guideline",
    "source_url": "https://www.mofcom.gov.cn/zcfb/fwmy/art/2026/art_2f6a22f191e34d8a97883fc9e656ceb8.html",
@@ -20,7 +20,10 @@
    "searched_at": "2026-12-10",
    "summary": "商务部会同中央宣传部、中央网信办、工信部、文旅部、人民银行、国家数据局、国家外汇局印发《数字贸易重点领域指导目录》，提出 29 项数字贸易重点发展细分领域，涵盖数字技术贸易、数字服务贸易、数字产品贸易、数据交易与数据要素流通支持服务四个方面，供各地方各部门推进数字贸易工作参考、供企业识别数字贸易业态范畴。",
    "local_path": "cache/mofcom/商务部等8部门关于印发_数字贸易重点领域.html",
-   "format": "html"
+   "format": "html",
+   "attachment_url": "https://www.mofcom.gov.cn/cms_files/filemanager/10364010/attach/202612/876d606a8eab4e89a9297507ffdab659.pdf",
+   "text_path": "cache/mofcom/商务部等8部门关于印发_数字贸易重点领域_指导目录.txt",
+   "date_evidence": "通知页页首发布日期 2026-12-09；文末落款 2026年11月25日（date 取成文日期）；《指导目录》全文在官方 PDF 附件"
   }
  ]
 }
