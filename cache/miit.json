@@ -616,5 +616,83 @@
   "summary": "规范互联网数据中心业务计费管理，围绕计费管理制度、标准规范、计费准确性、计费透明度、风险监测预警、违规处置六方面部署任务，覆盖云主机、云存储、智能算力、超级算力及大模型调用Token等新兴业务计费项。",
   "local_path": "cache/miit/工业和信息化部办公厅关于规范互联网数据中.html",
   "format": "html"
+ },
+ {
+  "doc_number": "工信部联科〔2026〕285号",
+  "title": "工业和信息化部等九部门关于印发《国家人形机器人产业标准体系建设指南（2026版）》的通知",
+  "issuer": "工业和信息化部 中央网信办 国家发展改革委 民政部 交通运输部 文化和旅游部 国家卫生健康委 市场监管总局 国家数据局",
+  "date": "2026-12-10",
+  "date_source": "page-metadata",
+  "date_evidence": "页面结构化字段「成文日期：2026-12-10」；文末九部门落款「2026年12月10日」；发布 2026-12-18",
+  "published_date": "2026-12-18",
+  "issued_date": "2026-12-10",
+  "doc_type": "standard",
+  "source_url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_776d86618fbe4ee7a7965e5df7793a4c.html",
+  "tags": [
+   "人形机器人",
+   "具身智能",
+   "标准体系",
+   "标准化",
+   "人工智能"
+  ],
+  "searched_at": "2026-12-21",
+  "summary": "工业和信息化部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》，将人形机器人产业标准体系分为基础共性、类脑与智算、肢体与部组件、整机与系统、应用、安全伦理6个部分；提出到2028年建成系统科学、协调配套的人形机器人产业标准体系，完成至少100项关键标准制定，开展标准宣贯和实施推广的企事业单位超过200家。",
+  "format": "pdf",
+  "local_path": "cache/miit/attachments/renxingjiqiren_chanye_biaozhun_tixi_2026.pdf",
+  "page_path": "cache/miit/renxingjiqiren_chanye_biaozhun_tixi_2026.html",
+  "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202612/2fc9fa3bc63b4afa833da9a75f489aab.pdf",
+  "text_path": "cache/miit/attachments/renxingjiqiren_chanye_biaozhun_tixi_2026.txt"
+ },
+ {
+  "doc_number": "工信厅信管函〔2026〕487号",
+  "title": "工业和信息化部办公厅关于印发《工业互联网与航空制造行业融合应用参考指南（2026年）》的通知",
+  "issuer": "工业和信息化部办公厅",
+  "date": "2026-10-13",
+  "date_source": "page-metadata",
+  "date_evidence": "页面结构化字段「成文日期：2026-10-13」；文末落款「工业和信息化部办公厅 2026年10月13日」；发布 2026-12-18",
+  "published_date": "2026-12-18",
+  "issued_date": "2026-10-13",
+  "doc_type": "guideline",
+  "source_url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_f238f48e5bf94157b9aad29f6daafe3a.html",
+  "tags": [
+   "工业互联网",
+   "航空制造",
+   "融合应用",
+   "数智化转型",
+   "参考指南"
+  ],
+  "searched_at": "2026-12-21",
+  "summary": "工业和信息化部办公厅印发。指南梳理工业互联网与航空制造行业融合应用的总体框架，提出平台化设计、智能化生产、网络化协同、可视化治理、数字化管理、服务化延伸、个性化定制、精细化投融八大应用模式，覆盖研发设计、装备制造、生产管理、装配集成、试验试飞、运维服务等环节，并从基础设施建设、工业互联网产品、场景解决方案商等方面给出供给保障，为航空制造企业开展数智化转型提供参考。",
+  "format": "pdf",
+  "local_path": "cache/miit/attachments/gongyehulianwang_hangkong_zhizao_2026.pdf",
+  "page_path": "cache/miit/gongyehulianwang_hangkong_zhizao_2026.html",
+  "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202612/90e24a6e474440b38d3e22d76ca1e072.pdf",
+  "text_path": "cache/miit/attachments/gongyehulianwang_hangkong_zhizao_2026.txt"
+ },
+ {
+  "doc_number": "工信厅信管函〔2026〕517号",
+  "title": "工业和信息化部办公厅关于印发《工业互联网与农机装备行业融合应用参考指南（2026年）》的通知",
+  "issuer": "工业和信息化部办公厅",
+  "date": "2026-10-26",
+  "date_source": "page-metadata",
+  "date_evidence": "页面结构化字段「成文日期：2026-10-26」；文末落款「工业和信息化部办公厅 2026年10月26日」；发布 2026-12-18",
+  "published_date": "2026-12-18",
+  "issued_date": "2026-10-26",
+  "doc_type": "guideline",
+  "source_url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_efb70c7e97844d9dbc21344b749d1b7e.html",
+  "tags": [
+   "工业互联网",
+   "农机装备",
+   "融合应用",
+   "数智化转型",
+   "参考指南"
+  ],
+  "searched_at": "2026-12-21",
+  "summary": "工业和信息化部办公厅印发。指南围绕农机装备行业研发设计、生产制造、试验验证、作业运行、运维服务、产业协同等环节，提出平台化设计、个性化定制、智能化生产、数字化管理、网络化协同、服务化延伸、精细化投融、可视化治理、融合化作业九大应用模式、共149个典型场景；并给出我国农机装备行业现状数据（农作物耕种收综合机械化率76.7%，农用无人机保有量超过30万架）。",
+  "format": "pdf",
+  "local_path": "cache/miit/attachments/gongyehulianwang_nongjizhuangbei_2026.pdf",
+  "page_path": "cache/miit/gongyehulianwang_nongjizhuangbei_2026.html",
+  "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202612/eaf938cb1be148be96fef5927ecfa5bf.pdf",
+  "text_path": "cache/miit/attachments/gongyehulianwang_nongjizhuangbei_2026.txt"
  }
 ]
