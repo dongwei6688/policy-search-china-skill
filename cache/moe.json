@@ -75,5 +75,30 @@
   "format": "html",
   "local_path": "cache/moe/zhonggong_guoban_jichujiaoyu_gaozhiliang_2026.html",
   "page_path": "cache/moe/zhonggong_guoban_jichujiaoyu_gaozhiliang_2026.html"
+ },
+ {
+  "doc_number": "国办发〔2026〕34号",
+  "title": "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知",
+  "issuer": "国务院办公厅",
+  "date": "2026-12-23",
+  "date_source": "doc-issued",
+  "published_date": "2026-12-28",
+  "issued_date": "2026-12-23",
+  "doc_type": "",
+  "source_url": "http://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1778/202612/t20261229_1464351.html",
+  "tags": [
+   "科学素质",
+   "科普",
+   "人工智能+科普",
+   "科普数智化",
+   "数字素养",
+   "人工智能教育",
+   "十五五"
+  ],
+  "searched_at": "2026-12-29",
+  "summary": "国务院办公厅印发《全民科学素质行动规划纲要实施方案》，提出到2030年公民具备科学素质比例达到22%，部署青少年、农民、产业工人、老年人、领导干部和公务员、科技工作者六类人群科学素质提升行动，并实施科普资源提质、科普数智化建设、科普基础设施建设、基层科普能力提升、科学素质国际交流合作五项工程；其中安排实施“人工智能+科普”行动，建设科普语料库与科普可信数据空间、研发科普智能体、推进“科普中国”平台数智化升级，加强中小学人工智能教育与信息科技课程、面向老年人开展数智技术应用培训。",
+  "local_path": "cache/moe/国务院办公厅关于印发_全民科学素质行动规.html",
+  "format": "html",
+  "date_evidence": "文末落款「国务院办公厅 2026年12月23日」；页面「日期：2026-12-28 来源：中国政府网」记 published_date"
  }
 ]
