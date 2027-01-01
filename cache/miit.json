@@ -694,5 +694,33 @@
   "page_path": "cache/miit/gongyehulianwang_nongjizhuangbei_2026.html",
   "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202612/eaf938cb1be148be96fef5927ecfa5bf.pdf",
   "text_path": "cache/miit/attachments/gongyehulianwang_nongjizhuangbei_2026.txt"
+ },
+ {
+  "doc_number": "工信部联企业〔2026〕305号",
+  "title": "工业和信息化部等七部门关于印发《推动大中小企业协同融通发展三年行动计划（2027—2029年）》的通知",
+  "issuer": "工业和信息化部 财政部 商务部 国务院国资委 国家知识产权局 国家数据局 全国工商联",
+  "date": "2026-12-20",
+  "date_source": "page-metadata",
+  "date_evidence": "页面结构化字段「成文日期：2026-12-20」；文末七部门落款「2026年12月20日」；页面发布日期 2026-12-30",
+  "published_date": "2026-12-30",
+  "issued_date": "2026-12-20",
+  "doc_type": "plan",
+  "source_url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_b607158d0e7f41fab9b905dd79441429.html",
+  "tags": [
+   "大中小企业融通",
+   "数据要素",
+   "产业数字化平台",
+   "工业互联网",
+   "可信数据空间",
+   "算力",
+   "中小企业"
+  ],
+  "searched_at": "2027-01-01",
+  "summary": "工业和信息化部、财政部、商务部、国务院国资委、国家知识产权局、国家数据局、全国工商联七部门印发。行动计划提出到 2029 年，分行业分领域建成一批以产业链生态建设为驱动、以数据要素赋能为核心的产业数字化平台，打造平台赋能、数据联通、创新协同、产能共享等新型融通模式；部署创新互促、市场共拓、产业共链、生态共筑四大行动：引导大企业向中小企业开放设计研发平台、科研仪器、算力等创新资源，推动国有企业率先试用、首购中小企业创新产品；实施中央企业产业链融通发展共链行动；支持产业链数字化平台、工业互联网平台向中小企业开放技术接口与数据资源；推动大企业向中小企业开放数据资源，发布央企人工智能行业高质量数据集，组建重点行业央企数据产业共同体，建设可信数据空间，支持大企业基于行业大模型建设垂直行业平台、提供智能体模板与能力组件。",
+  "format": "pdf",
+  "local_path": "cache/miit/attachments/dazhongxiaoqiye_xietongrongtong_2027-2029.pdf",
+  "page_path": "cache/miit/dazhongxiaoqiye_xietongrongtong_2027-2029.html",
+  "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202612/dddd5764a8544f958de57c22810a8a33.pdf",
+  "text_path": "cache/miit/attachments/dazhongxiaoqiye_xietongrongtong_2027-2029.txt"
  }
 ]
